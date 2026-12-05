@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/orientable",
-  "textures": {
-    "front": "gtmue:block/machine/super_distillus_front",
-    "side": "gtmue:block/machine/super_distillus_side",
-    "top": "gtmue:block/machine/super_distillus_side"
-  }
-}
