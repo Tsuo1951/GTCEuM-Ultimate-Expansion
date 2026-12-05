@@ -1,5 +1,6 @@
 package tsuo1951.gtmue.common.data
 
+import com.gregtechceu.gtceu.GTCEu
 import com.gregtechceu.gtceu.api.data.RotationState
 import com.gregtechceu.gtceu.api.machine.MultiblockMachineDefinition
 import com.gregtechceu.gtceu.api.machine.multiblock.PartAbility
@@ -57,7 +58,10 @@ object GTMUEMachines {
                     .build()
             }
             .allowExtendedFacing(false)
-            .simpleModel(GTMUltimateExpansion.id("block/machine/template/super_distillus"))
+            .workableCasingModel(
+                GTCEu.id("block/casings/solid/machine_casing_stable_titanium"),
+                GTCEu.id("block/multiblock/distillation_tower")
+            )
             .register()
     }
 }
