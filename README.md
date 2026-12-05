@@ -23,7 +23,7 @@ Building from Source
 
 Clone the repository and execute the Gradle build task:
 
-git clone 
+git clone https://github.com/Tsuo1951/GTCEuM-Ultimate-Expansion.git
 cd GTCEuM-Ultimate-Expansion
 ./gradlew build
 
