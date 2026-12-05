@@ -36,12 +36,12 @@ Licensing
 This project uses separate licenses for source code and artistic assets:
 
 - Source code: GNU Lesser General Public License v3.0 — see "LICENSE" (LICENSE).
-- Minecraft Forge — for developing and maintaining the Forge modding platform.
 - Original assets: CC BY-NC-SA 4.0 International — see "LICENSE-ASSETS" (LICENSE-ASSETS).
 
 Credits
 
 - GregTech CEu Modern Team — for developing and maintaining GregTech CEu Modern.
+- Minecraft Forge — for developing and maintaining the Forge modding platform.
 
 Disclaimer
 
