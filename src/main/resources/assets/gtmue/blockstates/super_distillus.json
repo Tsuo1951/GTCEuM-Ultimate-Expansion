@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "gtmue:block/machine/super_distillus"
+    },
+    "facing=east": {
+      "model": "gtmue:block/machine/super_distillus",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "gtmue:block/machine/super_distillus",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "gtmue:block/machine/super_distillus",
+      "y": 270
+    }
+  }
+}
