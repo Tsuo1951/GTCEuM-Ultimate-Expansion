@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TCT",
+    "PDP",
+    "TCT"
+  ],
+  "key": {
+    "T": {
+      "item": "gtceu:stable_machine_casing"
+    },
+    "C": {
+      "tag": "gtceu:circuits/iv"
+    },
+    "P": {
+      "item": "gtceu:iv_electric_pump"
+    },
+    "D": {
+      "item": "gtceu:distillation_tower"
+    }
+  },
+  "result": {
+    "item": "gtmue:super_distillus",
+    "count": 1
+  }
+}

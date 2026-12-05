@@ -1,6 +1,9 @@
 package tsuo1951.gtmue;
 
 import com.gregtechceu.gtceu.api.registry.registrate.GTRegistrate;
+import com.gregtechceu.gtceu.api.machine.MachineDefinition;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import tsuo1951.gtmue.common.data.GTMUEMachines;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraftforge.fml.common.Mod;
 import org.apache.logging.log4j.LogManager;
@@ -14,6 +17,8 @@ public class GTMUltimateExpansion {
     public static final GTRegistrate REGISTRATE = GTRegistrate.create(MOD_ID);
 
     public GTMUltimateExpansion() {
+        FMLJavaModLoadingContext.get().getModEventBus().addGenericListener(
+                MachineDefinition.class, event -> GTMUEMachines.register());
         REGISTRATE.registerRegistrate();
 
         LOGGER.info("GTCEuM Ultimate Expansion initialized!");
